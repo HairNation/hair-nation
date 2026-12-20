@@ -1,0 +1,3 @@
+Put your Instagram reel files (.mp4 or .webm) in this folder.
+They replace the Instagram embeds and autoplay muted, in file-name order.
+After adding files to a live site, rebuild it (npm run build).
