@@ -24,6 +24,32 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Page scrollbar in the site colours. */
+html::-webkit-scrollbar {
+  width: 12px;
+}
+
+html::-webkit-scrollbar-track {
+  background: var(--mint);
+}
+
+html::-webkit-scrollbar-thumb {
+  border: 2px solid var(--mint);
+  border-radius: 999px;
+  background: var(--grad);
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background: var(--teal-dark);
+}
+
+/* Firefox has no ::-webkit-scrollbar. Chrome would drop the rules above if it saw scrollbar-color. */
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-color: var(--teal) var(--mint);
+  }
+}
+
 body {
   color: var(--ink);
   background: #fff;
