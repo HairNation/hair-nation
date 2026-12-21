@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { callUrl, instagramUrl, mapUrl, site } from "@/lib/site";
-import { Facebook, Instagram, Mail, Phone, Pin, Youtube } from "./Icons";
+import { Clock, Facebook, Instagram, Mail, Phone, Pin, Youtube } from "./Icons";
 
 const external = { target: "_blank", rel: "noopener noreferrer" };
 
@@ -42,6 +42,14 @@ export default function Footer() {
           <a className="contact" href={mapUrl} {...external}>
             <Pin size={18} /> {site.address}
           </a>
+          <span className="contact">
+            <Clock size={18} />
+            <span>
+              {site.hours}
+              <br />
+              {site.closed}
+            </span>
+          </span>
           <div className="socials">
             <a href={instagramUrl} aria-label="Instagram" {...external}>
               <Instagram size={20} />

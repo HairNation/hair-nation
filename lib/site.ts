@@ -9,6 +9,8 @@ export const site = {
   email: "hairnationnonsurgical@gmail.com",
   address: "Shop No. 8, Sortee Somnath CHS Ltd, New Link Road, Kandarpada, Dahisar West, Mumbai",
   location: "Dahisar West, Mumbai",
+  hours: "Tuesday to Sunday, 11 AM – 8 PM",
+  closed: "Monday closed",
   /** Latitude,longitude of the shop. */
   mapPoint: "19.25823402404785,72.85355377197266",
   youtube: "",

@@ -29,6 +29,9 @@ export const Chevron = ({ size, left }: P & { left?: boolean }) => (
 export const Calendar = (p: P) => (
   <Svg {...p}><rect x="3" y="5" width="18" height="16" rx="3" /><path d="M8 3v4M16 3v4M3 10h18M8 14h2M14 14h2M8 17.5h2" /></Svg>
 );
+export const Clock = (p: P) => (
+  <Svg {...p}><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3.5 2" /></Svg>
+);
 export const Layers = (p: P) => (
   <Svg {...p}><path d="M12 3l9 5-9 5-9-5 9-5zM3 12.5l9 5 9-5M3 16.5l9 5 9-5" /></Svg>
 );

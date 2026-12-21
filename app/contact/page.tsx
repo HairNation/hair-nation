@@ -4,7 +4,7 @@ import EnquiryForm from "@/components/EnquiryForm";
 import FloatingButtons from "@/components/FloatingButtons";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
-import { Facebook, Instagram, Mail, Phone, Pin, WhatsApp } from "@/components/Icons";
+import { Clock, Facebook, Instagram, Mail, Phone, Pin, WhatsApp } from "@/components/Icons";
 import { bookingUrl, callUrl, instagramUrl, mapUrl, site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -57,6 +57,12 @@ export default function Contact() {
             <EnquiryForm />
             <div className="visit" data-reveal="right">
               <h2>Find Our Shop</h2>
+              <p className="contact">
+                <Clock size={20} />
+                <span>
+                  {site.hours} ({site.closed})
+                </span>
+              </p>
               <iframe
                 src={`${mapUrl}&output=embed`}
                 title="Hair Nation on Google Maps"
