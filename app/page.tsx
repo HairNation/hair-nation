@@ -1,11 +1,20 @@
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
+import type { Metadata } from "next";
+import BusinessData from "@/components/BusinessData";
 import CompareSlider from "@/components/CompareSlider";
 import { Arrow, Check, Scissors, Shield } from "@/components/Icons";
 import PageShell from "@/components/PageShell";
 import { Benefits, Cta, HairSystems, HowItWorks, Results, Testimonials, WhyUs } from "@/components/Sections";
 import Videos from "@/components/Videos";
+import { pageMeta } from "@/lib/seo";
 import { bookingUrl, reels } from "@/lib/site";
+
+export const metadata: Metadata = pageMeta(
+  "/",
+  "Non-Surgical Hair Replacement in Mumbai | Hair Nation",
+  "Hair systems (hair patches) matched, fitted and styled for a natural look, without surgery. Hair Nation, Dahisar West, Mumbai. Book a free consultation.",
+);
 
 const external = { target: "_blank", rel: "noopener noreferrer" };
 
@@ -35,16 +44,17 @@ function localVideos() {
 export default function Home() {
   return (
     <PageShell>
+      <BusinessData />
       <section id="home" className="hero">
         <div className="container hero-grid">
           <div className="hero-copy">
-            <span className="eyebrow">Non-Surgical Hair Replacement</span>
+            <span className="eyebrow">Non-Surgical Hair Replacement in Mumbai</span>
             <h1>
               Transform Your Look with a Natural <em>Fuller Hair</em>
             </h1>
             <p>
-              Custom hair systems, fitted and styled by experts. No surgery, no medication, just a
-              look that feels like you again.
+              Custom hair systems, also called hair patches, fitted and styled by experts in Dahisar West. No
+              surgery, no medication, just a look that feels like you again.
             </p>
             <div className="hero-actions">
               <a className="btn" href={bookingUrl} {...external}>

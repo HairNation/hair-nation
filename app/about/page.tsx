@@ -3,12 +3,14 @@ import { Check, Instagram, Phone, Pin, WhatsApp } from "@/components/Icons";
 import PageHero from "@/components/PageHero";
 import PageShell from "@/components/PageShell";
 import { delay, HowItWorks, WhyUs } from "@/components/Sections";
+import { pageMeta } from "@/lib/seo";
 import { bookingUrl, callUrl, instagramUrl, mapUrl, site } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "About Us | Hair Nation, Dahisar West, Mumbai",
-  description: `Hair Nation fits non-surgical hair systems in ${site.location}. WhatsApp or call ${site.phoneDisplay}.`,
-};
+export const metadata: Metadata = pageMeta(
+  "/about",
+  "About Hair Nation | Hair Systems in Dahisar West, Mumbai",
+  `Hair Nation fits non-surgical hair systems in ${site.location}. See how it works and get answers to common questions. WhatsApp or call ${site.phoneDisplay}.`,
+);
 
 const concerns = [
   { image: "c1-before", title: "Thinning Crown", text: "Hair getting see-through on top and at the back of the head." },
@@ -30,6 +32,10 @@ const questions = [
   [
     "Is this a hair transplant?",
     "No. A hair system is a fine base with hair on it, fitted over the area where hair is thin or missing. There is no surgery.",
+  ],
+  [
+    "Is a hair system the same as a hair patch?",
+    "Yes. Hair patch is the everyday name for a hair system: hair on a fine base that covers the area where your own hair is thin.",
   ],
   [
     "Will it look natural?",

@@ -1,16 +1,19 @@
 import type { Metadata } from "next";
+import BusinessData from "@/components/BusinessData";
 import Effects from "@/components/Effects";
 import EnquiryForm from "@/components/EnquiryForm";
 import FloatingButtons from "@/components/FloatingButtons";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import { Clock, Facebook, Instagram, Mail, Phone, Pin, WhatsApp } from "@/components/Icons";
+import { pageMeta } from "@/lib/seo";
 import { bookingUrl, callUrl, instagramUrl, mapUrl, site } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Contact Us | Hair Nation, Dahisar West, Mumbai",
-  description: `Call or WhatsApp Hair Nation on ${site.phoneDisplay}, or visit us at ${site.address}.`,
-};
+export const metadata: Metadata = pageMeta(
+  "/contact",
+  "Contact Hair Nation | Dahisar West, Mumbai",
+  `Call or WhatsApp ${site.phoneDisplay} for a free hair system consultation, or visit us on New Link Road, Dahisar West, Mumbai. ${site.hours}.`,
+);
 
 const cards = [
   { Icon: Phone, title: "Call Us", text: site.phoneDisplay, action: "Call now", href: callUrl },
@@ -24,6 +27,7 @@ const external = { target: "_blank", rel: "noopener noreferrer" };
 export default function Contact() {
   return (
     <>
+      <BusinessData />
       <Effects />
       <Header />
       <main>

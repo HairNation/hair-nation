@@ -2004,3 +2004,41 @@ main,
 .concerns article:hover img {
   scale: 1.08;
 }
+
+/* ---------- 404 page ---------- */
+.not-found {
+  display: grid;
+  align-items: center;
+  min-height: min(70vh, 720px);
+}
+
+.not-found-code {
+  display: block;
+  font-size: clamp(6rem, 20vw, 13rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  color: transparent;
+  background: var(--grad);
+  background-clip: text;
+}
+
+.not-found .hero-actions {
+  justify-content: center;
+}
+
+.not-found-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 26px;
+  margin-top: 30px;
+}
+
+.not-found-links a {
+  padding-block: 6px;
+  color: var(--teal-dark);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}

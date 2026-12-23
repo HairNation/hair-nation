@@ -14,6 +14,8 @@ export const site = {
   /** Latitude,longitude of the shop. */
   mapPoint: "19.25823402404785,72.85355377197266",
   youtube: "",
+  /** The code from Google Search Console ("HTML tag" method). Only the content value; it is not a secret. */
+  googleVerification: "",
   facebook: "https://www.facebook.com/share/1LH9isB1po/",
 };
 
